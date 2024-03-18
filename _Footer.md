@@ -1,0 +1,1 @@
+(c) Urszula Nebelska, Rushana Abdukhamidova, Weronika Wolska
