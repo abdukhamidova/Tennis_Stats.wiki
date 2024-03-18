@@ -26,7 +26,7 @@ W trybie przeglądania wprowadzonych wcześniej meczów użytkownik ma możliwo�
 przeglądania statystyk wybranego meczu wraz z wynikiem lub usunąć zapisany mecz 
 bezpowrotnie. Mecze ustawione są w kolejności od najpóźniej wprowadzonych (najnowszych) do 
 najwcześniej wprowadzonych (najstarszych)
-## Zasady wprowadzania danych:# 
+## Zasady wprowadzania danych:
 Na początku każdego punktu do wyboru jest 5 możliwości: as („Ace”), błąd z serwisu („Fault”), 
 piłka bezpośrednio wygrana z odbioru osobno z forehandu i backhandu („Forehand Return 
 Winner”, „Backhand Return Winner”), błąd z odbioru („Backhand Return Error”,„Forehand Return 
